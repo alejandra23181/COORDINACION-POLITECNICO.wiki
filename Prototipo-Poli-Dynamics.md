@@ -1,1 +1,0 @@
-[https://marvelapp.com/57d7ji5/screen/68723826](Prototipo Poli Dynamics)
