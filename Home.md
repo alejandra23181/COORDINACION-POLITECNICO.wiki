@@ -1,0 +1,1 @@
+Welcome to the COORDINACION-POLITECNICO wiki!
